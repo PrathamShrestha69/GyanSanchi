@@ -5,14 +5,31 @@ import { useNavigate } from "react-router";
 
 const Features = () => {
   const navigate = useNavigate();
+  useGSAP(() => {
+    const tl = gsap.timeline();
+    tl.from("#title,#parag",{
+      opacity:0, yPercent: 200,
+      duration: 2,
+      ease: "expo.out",
+      stagger:0.02,
+      scrollTrigger:{
+        trigger:"#title",
+        start: "top 80%",
+        end:   "top 60%",
+        toggleActions: "play none none none",
+        markers:true,
+        scrub: 1.5,
+      }
+    })
+  })
 
   return (
     <section id="features" className="py-16 px-4">
       <div className="text-center mb-8">
-        <h2 className="text-4xl font-extrabold mb-2">
+        <h2 id="title" className="text-4xl font-extrabold mb-2">
           Our <span className="gradient-text">Features</span>
         </h2>
-        <p className="text-gray-400 max-w-xl mx-auto">
+        <p id="parag" className="text-gray-400 max-w-xl mx-auto">
           Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur
           similique sapiente possimus saepe nisi consequuntur odio nemo hic
           maxime exercitationem error fugiat quibusdam enim, excepturi dolores

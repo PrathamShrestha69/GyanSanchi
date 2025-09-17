@@ -14,23 +14,7 @@ const HeroSection = () => {
     const tl = gsap.timeline();
     tl.from("#head", { y: -100, opacity: 0, duration: 1 });
     tl.from("#para", { y: -100, opacity: 0, duration: 1 }, "-=0.5");
-    tl.from(
-      "#features",
-      {
-        y: 100,
-        opacity: 0,
-        duration: 2,
-        scrollTrigger: {
-          trigger: "#features",
-          start: "top 60%",
-          end: "bottom 20%",
-          toggleActions: "play none none none",
-        },
-        ease: "power2.out",
-        stagger: 0.3,
-      },
-      "-=0.5"
-    );
+   
   });
 
   return (
