@@ -13,8 +13,7 @@ const Notes = () => {
         "public/books?page=1&limit=20&inc=kind%252Cid%252Cetag%252CvolumeInfo&query=tech"
       )
       .then((res) => {
-        console.log("Notes: books response status", res.status);
-        console.log("Notes: books payload:", res.data.data.data);
+        
         const books = res.data.data.data || [];
         setBook(books);
       })

@@ -15,8 +15,7 @@ const Navbar = () => {
 
   const handleLogout = async () => {
     try {
-      await logoutUser();
-      dispatch(logout());
+      window.location.reload();
       toast.success("Logged out successfully!");
       setShowDropdown(false);
     } catch (error) {

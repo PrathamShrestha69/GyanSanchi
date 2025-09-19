@@ -58,7 +58,7 @@ const VideoPlay = () => {
             />
           </div>
         ) : (
-          <video src={embedSrc} controls className="w-full rounded-lg" />
+          <video src={embedSrc} controls autoPlay className="w-full rounded-lg" />
         )}
       </div>
     </div>

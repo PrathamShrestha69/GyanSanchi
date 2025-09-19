@@ -34,7 +34,7 @@ const Login = () => {
       }
       dispatch(setUser(returnedUser));
       toast.success("Login successful!");
-      navigate("/course");
+      navigate("/notes");
     } catch (error) {
       toast.error("Login failed!");
       console.error("Login failed:", error);
