@@ -17,7 +17,6 @@ const Features = () => {
         start: "top 80%",
         end:   "top 60%",
         toggleActions: "play none none none",
-        markers:true,
         scrub: 1.5,
       }
     })
